@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+html {
+    font-family: Red, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+* {
+    box-sizing: inherit;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+header ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+header li {
+    list-style: none;
+}
+
+/* ------------------------------------------------- */
+
+section {
+    background-color: rgba(66, 129, 164, 1);
+}
+
+hr {
+    width: 100%;
+    border: 2px solid;
+    border-color: #000000;
+    margin: 0px;
+}
+
+.carteEmploi {
+    display: flex;
+    flex-direction: column;
+    border-style: inset;
+    border: 4px solid;
+    border-color: #000000;
+    width: 400px;
+}
+
+.titreCarteEmploi {
+    padding: 0px 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.blocAdresseEmploi {
+    padding: 0px 20px;
+}
+
+.voirFicheEmploi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.adresseEmploi {
+    margin-bottom: 5px;
+}
+
+.codePostalEmploi {
+    margin-top: 5px;
+}
+
+.voirFicheEmploi button{
+    margin: 10px;
+    font-size: 200%;
+    text-align: center;
+    height: 40px;
+    width: 60px;
+    border: 4px solid;
+    border-color: #000000;
+    background-color: #FFFFFF;
+}
+/* ------------------------------------------------- */
+
+footer {
+    background-color: rgba(66, 129, 164, 1);
+    text-align: center;
+    padding: 20px 0px 10px 0px;
+}
+
+footer ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer li {
+    list-style: none;
+}
